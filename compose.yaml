@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: sp-dashboard
+    container_name: sp-dashboard-frontend
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 8000:8000

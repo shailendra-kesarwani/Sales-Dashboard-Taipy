@@ -1,0 +1,150 @@
+.my-text1 {
+    font-size: .875rem;
+}
+.my-text2 {
+    font-size: .75rem;
+}
+.my-text3 {
+    color:Tomato;
+}
+.text-purple {
+    color:#7019ee;
+    font-size: x-large;
+}
+.text-red {
+    color:red;
+}
+.text-orange {
+    color:orange;
+}
+.text-green {
+    color: green;
+}
+.white-text {
+    color:#ffffff;
+}
+.text-bold {
+    /* display: inline-block; */
+    font-weight: bold;
+    padding: none;
+    border: none;
+    margin: none;
+    /* margin-bottom: 0px;
+    padding-bottom: 0px;
+    font-family: 'Times New Roman';
+    line-height: 34px;
+    height: 35px;
+    margin:0;
+	vertical-align:bottom; */
+}
+.text-grey {
+    color: grey;
+}
+.text-xx-small {
+    /* display: inline-block; */
+    font-size: xx-small;
+    color: grey;
+    /* font-weight: bold;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    font-family: 'Times New Roman';
+    line-height: 34px;
+    height: 35px;
+    margin:0;
+	vertical-align:bottom; */
+}
+.text-small {
+    font-size: small;
+    color: grey;
+}
+.text-x-small {
+    font-size: x-small;
+    color: grey;
+}
+.large-font {
+    font-size: large;
+    --element-padding: 10;
+}
+.align-right {
+    text-align: right;
+}
+.align-center {
+    text-align: center;
+}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+/* .card {
+    --element-padding: 0;
+} */
+.card-row1 {
+    height: 250px;
+}
+
+.card-row2 {
+    height: 275px;
+}
+
+/* .card-row2-5 {
+    height: 125px;
+} */
+
+.card-row3 {
+    height: 250px;
+}
+
+.card-no_padding {
+    --element-padding: 0;
+}
+
+.card-bg {
+    --element-padding: 0;
+    background-color: #a0c4e4;
+}
+
+.taipy-selector {
+    /* .MuiInputBase-root {
+        background-color: #a0c4e4;
+        color: #221025;
+        border-radius: 0px;
+        height: 50px
+    } */
+    .MuiList-root {
+        background-color: #a0c4e4;
+        color: #ffffff;
+    }
+}
+
+.bg-purple {
+    background-color:#7019ee;
+}
+
+.css-jywsqu {
+    line-height: 0;
+    box-sizing: border-box;
+}
+
+/* .taipy-selector { */
+    /* margin: 0px !important;  Global margin */
+    /* .MuiInputBase-root {     
+        background-color: #572c5f38;
+        color: #221025;
+        border-radius: 0px;
+        height: 50px
+    } */
+    /* .MuiList-root { List */
+        height: 70vh;      /* Limit height */
+        overflow-y: auto;  /* show vertical scroll if necessary */
+        /* .MuiListItemButton-root:nth-child(even) { 
+            background-color: lightgrey;
+            color: darkgrey;
+        }
+        .MuiListItemButton-root:nth-child(odd) { 
+            background-color: darkgrey;
+            color: lightgrey;
+        } */
+    /* } */
+/* } */
